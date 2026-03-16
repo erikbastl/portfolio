@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+  <title>Moje portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Lightbox -->
+  <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+  <style>
+    body{background:#f5f5f5}
+    .hero{padding:80px 0;text-align:center}
+    .gallery img{border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.15);transition:transform .2s}
+    .gallery img:hover{transform:scale(1.04)}
+    footer{margin-top:60px;padding:30px 0;background:#111;color:#fff;text-align:center}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">EduPortfolio</a>
+    <img class="navbar-brand"  href="img/výkres-2.png">
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Domů</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#galerie">Galerie</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://erikbastl.github.io/bootstrapslop/">Bootstrap projekt</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero container">
+  <h1 class="display-4">Moje grafické portfolio</h1>
+  <p class="lead">Ukázka grafických prací + Bootstrap projekt</p>
+
+  <a href="https://erikbastl.github.io/bootstrapslop/" class="btn btn-primary btn-lg mt-3">
+    Otevřít moji Bootstrap stránku
+  </a>
+</section>
+
+
+<!-- GALERIE -->
+<section class="container gallery">
+  <h2 class="text-center mb-5">Galerie</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <a href="výkres-2.svg" data-lightbox="portfolio" data-title="Grafický návrh 1">
+        <img src="img/výkres-2.svg" class="img-fluid" alt="grafika1">
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="výkres-3.svg" data-lightbox="portfolio" data-title="Grafický návrh 2">
+        <img src="img/výkres-3.svg" class="img-fluid" alt="grafika2">
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="výkres-4.svg" data-lightbox="portfolio" data-title="Grafický návrh 3">
+        <img src="img/výkres-4.svg" class="img-fluid" alt="grafika3">
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  <p>EduPortfolio s ručeným omezením</p>
+</footer>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox.min.js"></script>
+
+</body>
+</html>
